@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All AI calls go through `runAi` in src/lib/ai.functions.ts (Responses surface, streamed server-side); pages use `useAi` from src/lib/use-ai.ts. Why: one place for model choice and errors.
+- When the AI call fails, pages show a sample result with a visible "Demo mode" banner. Why: the owner wants demo output always labelled.
+- Tasks, saved work and settings live in browser storage via src/lib/store.ts. Why: no accounts yet; move to Lovable Cloud when sign-in is added.
+- Shared UI pieces (cards, output panel, disclaimer) live in src/components/grind/Parts.tsx; layout and nav in AppShell.tsx.
