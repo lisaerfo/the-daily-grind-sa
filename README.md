@@ -1,24 +1,122 @@
-# The Daily Grind
+The Daily Grind – AI Workplace Productivity Assistant
 
-I want to create a modern, AI-powered workplace productivity assistant application called The Daily Grind. I want it to feel like a coffee shop that also doubles as a workspace, so imagine a cosy, aesthetic coffee shop with warm lighting, plants, wooden textures, coffee, notebooks and a relaxed but productive atmosphere. I want it to have a professional dashboard but with a bit more personality and creativity rather than looking like a typical corporate application. Use a warm colour palette with creams,  browns, soft buttery yellows and touches of greens. I want rounded cards, clean fonts, subtle animations, simple icons and emojis to make it feel welcoming but still modern and professional amd simple to follow. Include a sidebar with a dashboard, smart email generator, meeting notes summarizer, AI task planner, AI research assistant, workplace chatbot, saved work and settings. The main dashboard should have a friendly welcome message, the current date, a productivity overview, completed and pending tasks, upcoming deadlines and quick access to all the different tools. I want all five AI features to be part of one integrated application rather than separate projects. The email generator should allow me to enter information about an email, choose who it is for and select a tone such as formal, friendly, professional or persuasive, then generate an email with a subject line that I can edit and copy. The meeting notes feature should allow me to paste notes or transcripts and have AI summarise them, identify important discussion points, decisions, action items, responsibilities and deadlines. The task planner should allow me to enter my tasks, deadlines, priorities and how much time I have available, then use AI to organise everything into a realistic daily or weekly schedule. I also want to be able to add, edit, delete and complete tasks. The research assistant should help me understand complicated topics, summarise articles, identify important information and provide useful insights and recommendations, preferably with sources where available. The chatbot should work like a personal workplace assistant that I can ask questions, brainstorm ideas with, get help with professional communication and use to organise my work or solve problems. I want all the AI features to have proper input sections and generated outputs that I can edit, copy, save or regenerate. Include a dark mode option, a way to save previous work and a responsive design that works on both desktop and mobile. I also want the application to actually function and not just look like a finished dashboard, so connect the AI features to a working AI model where possible and make sure buttons and features do what they are supposed to do. If an AI connection is not available, clearly indicate when something is in demo mode. Include a responsible AI disclaimer explaining that AI can make mistakes, that users should verify important information and review generated content before using it, and that confidential workplace information should be handled carefully. Overall, I want the application to have the feeling of a creative, independent coffee shop mixed with a modern productivity platform. Something that feels organised, inspiring, warm and enjoyable to use. I also want little details and phrases throughout the application, such as ‘Your ideas, brewed better’, ‘Less overwhelm, more getting things done’ and ‘One task at a time, one coffee at a time’
+Project Overview
 
-This project was built with [Lovable](https://lovable.dev).
+The Daily Grind is an AI-powered workplace productivity assistant designed to help users manage everyday work-related tasks more efficiently. The application brings multiple AI-powered tools together in one platform, creating a digital workspace inspired by a cosy, modern coffee shop.
 
-## Build with Lovable
+The purpose of the project is to demonstrate how Artificial Intelligence can be used to solve real-world workplace challenges, improve productivity, simplify communication and help users organise their daily responsibilities.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/e4601049-d1ef-4abf-867a-85f451cd214b).
+The application combines a professional productivity dashboard with a warm, creative and user-friendly design.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Features
 
-## Development
+The application is designed to include the following AI-powered features:
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+1. Smart Email Generator
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+* Generates professional emails based on user input.
+* Supports different writing tones, including formal, friendly and persuasive.
+* Allows users to edit and copy generated emails.
+
+2. Meeting Notes Summarizer
+
+* Summarises lengthy meeting notes and transcripts.
+* Extracts important discussion points and decisions.
+* Identifies action items, responsibilities and deadlines.
+
+3. AI Task Planner
+
+* Helps users organise daily and weekly tasks.
+* Prioritises tasks based on urgency and importance.
+* Creates structured schedules.
+* Allows users to manage and track completed tasks.
+
+4. AI Research Assistant
+
+* Helps users understand unfamiliar or complicated topics.
+* Summarises articles and information.
+* Identifies key insights and provides recommendations.
+
+5. AI Workplace Chatbot
+
+* Provides an interactive AI assistant for workplace-related questions.
+* Helps with brainstorming, problem-solving and communication.
+* Supports everyday productivity and organisation.
+
+Additional Features
+
+* Modern dashboard with sidebar navigation.
+* Responsive desktop and mobile design.
+* Coffee-inspired visual theme and colour palette.
+* Dark mode option.
+* Editable and copyable AI-generated content.
+* Saved work and productivity tracking.
+* Responsible AI disclaimer.
+
+Technologies and Tools Used
+
+The project is developed using AI-assisted application development tools and modern web technologies.
+
+* Lovable AI: AI-assisted application building and development.
+* React: Frontend application development.
+* TypeScript: Type-safe JavaScript development.
+* Tailwind CSS: Styling and responsive design.
+* AI Integration / API: Powers the AI-generated responses and productivity features.
+* GitHub: Source code management and project hosting.
+
+Note: Update this section to reflect the actual technologies and integrations used in your final application.
+
+Setup Instructions
+
+Follow these steps to access and run the project locally.
+
+1. Clone the repository
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Navigate to the project folder
+
+cd the-daily-grind
+
+3. Install dependencies
+
+npm install
+
+4. Configure environment variables
+
+If the application uses an external AI API, create a .env file in the project root and add the required API credentials.
+
+Example:
+
+VITE_AI_API_KEY=your_api_key_here
+
+Use the actual environment variable names required by your application. Never commit API keys or other private credentials to GitHub.
+
+5. Run the application
+
 npm run dev
-```
+
+Open the local development URL provided in your terminal to view the application.
+
+Team Members
+
+Project Developer: Lisa Erfort
+
+Project Type: Individual Project
+
+Responsible AI
+
+This application demonstrates the practical use of Artificial Intelligence in workplace productivity.
+
+AI-generated content should always be reviewed and verified by the user before being used or shared. AI can occasionally produce inaccurate or misleading information.
+
+Users should avoid entering confidential or sensitive workplace information unless appropriate security and authorisation measures are in place.
+
+AI is intended to support human decision-making, not replace human judgement.
+
+Project Objective
+
+The main objective of The Daily Grind is to demonstrate how AI can be integrated into a single application to make everyday workplace activities easier, more organised and more efficient.
+
+By combining email generation, meeting summaries, task planning, research assistance and an interactive chatbot, the project aims to create a practical digital workspace that helps users spend less time on repetitive tasks and more time on what matters.
+
